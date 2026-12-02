@@ -1,0 +1,13 @@
+
+{
+  "event": "order.created",
+  "timestamp": "2026-12-02T15:30:00Z",
+  "source": "openops-demo",
+  "data": {
+    "order_id": "ORD-10025",
+    "customer": "John Doe",
+    "amount": 149.99,
+    "currency": "EUR",
+    "status": "pending"
+  }
+}
